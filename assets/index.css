@@ -1,0 +1,61 @@
+/**
+ * Copy Code Plugin Styles
+ */
+
+ .copy-code-wrapper {
+    position: relative;
+}
+
+.copy-code-button {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: rgba(255, 255, 255, 0.9);
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    border-radius: 4px;
+    padding: 6px;
+    cursor: pointer;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.2s ease, visibility 0.2s ease, background-color 0.2s ease;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.copy-code-button:hover {
+    background: rgba(255, 255, 255, 1);
+    border-color: rgba(0, 0, 0, 0.2);
+}
+
+.copy-code-button:focus {
+    outline: 2px solid #2271b1;
+    outline-offset: 2px;
+}
+
+.copy-code-wrapper:hover .copy-code-button,
+.copy-code-button:focus {
+    opacity: 1;
+    visibility: visible;
+}
+
+.copy-code-button svg {
+    width: 18px;
+    height: 18px;
+    fill: currentColor;
+    color: #1d2327;
+}
+
+.copy-code-button.copied svg {
+    color: #00a32a;
+}
+
+/* Ensure code block has relative positioning if it doesn't already */
+.wp-block-code,
+.wp-block-code pre {
+    position: relative;
+}
